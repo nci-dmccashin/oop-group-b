@@ -30,7 +30,7 @@ public class ItemsTable extends javax.swing.JPanel {
         StringBuffer output = new StringBuffer();
         // Create new TableModel
         DefaultTableModel tableModel = new DefaultTableModel(new String[] {"Name", "Category", "Expiration Date", "Quantity"}, foodItems.size());
-        // Use ExpiryDateTrackerCalculator to get food items in sorted hashmap
+        // Use ExpiryDateTrackerCalculator to get food items in sorted ArrayList
         ExpiryDateTrackerCalculator expiryDateCalc = new ExpiryDateTrackerCalculator(foodItems);
         expiryDateCalc.calculateFoodExpiration();
         
