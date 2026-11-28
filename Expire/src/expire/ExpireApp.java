@@ -5,7 +5,7 @@
 package expire;
 
 import ExpiryTracker.ExpiryTrackerApp;
-import ExpiryTracker.FoodProduct;
+import foodinventory.FoodProduct;
 import expirytrack.wasteGUI;
 import foodinventory.InventoryGUI;
 import javax.swing.*;

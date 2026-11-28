@@ -8,6 +8,8 @@ import java.awt.Color;
 import java.util.ArrayList;
 import java.util.Iterator;
 
+import foodinventory.FoodProduct;
+
 /**
  *
  * @author danie

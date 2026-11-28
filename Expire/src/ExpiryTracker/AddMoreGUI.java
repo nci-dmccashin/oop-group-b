@@ -6,6 +6,8 @@ package ExpiryTracker;
 
 import java.util.ArrayList;
 
+import foodinventory.FoodProduct;
+
 /**
  *
  * @author danie
@@ -136,7 +138,7 @@ public class AddMoreGUI extends ExpiryTrackerCommonGUI {
         // Parse text into int
         int quantity = Integer.parseInt(quantityTI.getText());
         String expiryDate = expiryDateTI.getText();
-        FoodProduct newProduct = new FoodProduct(name, category, quantity, expiryDate);
+        FoodProduct newProduct = new FoodProduct(name, category, expiryDate, quantity);
         
         // Add to ArrayList
         foodItems.add(newProduct);

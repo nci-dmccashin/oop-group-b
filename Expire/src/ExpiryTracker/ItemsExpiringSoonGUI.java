@@ -9,6 +9,8 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import javax.swing.table.DefaultTableModel;
 
+import foodinventory.FoodProduct;
+
 /**
  *
  * @author danie

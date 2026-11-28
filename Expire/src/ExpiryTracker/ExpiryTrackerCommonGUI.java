@@ -6,6 +6,8 @@ package ExpiryTracker;
 
 import java.util.ArrayList;
 
+import foodinventory.FoodProduct;
+
 /**
  *
  * @author danie

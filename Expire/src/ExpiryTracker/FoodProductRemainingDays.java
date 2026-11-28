@@ -4,6 +4,8 @@
  */
 package ExpiryTracker;
 
+import foodinventory.FoodProduct;
+
 /**
  *
  * @author danie
