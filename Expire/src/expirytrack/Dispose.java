@@ -22,14 +22,17 @@ public class Dispose {
     }
 
     public String getRecommend() {
-
-        if (wasteType.equalsIgnoreCase("plastic")) {
+        
+        if (wasteType == null || wasteType.isEmpty()) {
+            return "Please enter a waste type.";
+        }
+        else if (wasteType.equalsIgnoreCase("plastic")) {
             recommend = "Place in the recycling / green bin.";
         }
         else if (wasteType.equalsIgnoreCase("paper")) {
             recommend = "Place in the recycling / green bin.";
         }
-        else if (wasteType.equalsIgnoreCase("cardboard")) {
+        else if (wasteType.equalsIgnoreCase("carton")) {
             recommend = "Place in the recycling / green bin.";
         }
         else if (wasteType.equalsIgnoreCase("can")) {
@@ -43,6 +46,12 @@ public class Dispose {
         }
         else if (wasteType.equalsIgnoreCase("general")) {
             recommend = "Black bin - General waste.";
+        }
+        else if (wasteType.equalsIgnoreCase("general waste")) {
+            recommend = "Black bin - General waste.";
+        }
+        else if (wasteType.equalsIgnoreCase("food")) {
+        recommend = "Food waste can be composted.";
         }
         else {
             recommend = "Waste type not recognised.";
