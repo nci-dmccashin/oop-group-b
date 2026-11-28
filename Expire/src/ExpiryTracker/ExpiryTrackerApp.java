@@ -19,7 +19,8 @@ public class ExpiryTrackerApp {
     // Temporary: food products array list until inventory manager is implemented
     protected ArrayList<FoodProduct> foodProducts = new ArrayList();
     protected ExpiryDateTrackerManager edtm;
-    public ExpiryTrackerApp() {
+    public ExpiryTrackerApp(ArrayList<FoodProduct> foodProducts) {
+        this.foodProducts = foodProducts;
         // TODO code application logic here
         // Temporary: Create 6 food items
         for (int i = 0; i <= 3; i++) {

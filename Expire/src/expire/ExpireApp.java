@@ -53,7 +53,7 @@ public class ExpireApp extends JFrame {
 
         // Open Expiry Date Tracker
         expiryBtn.addActionListener(e -> {
-            ExpiryTrackerApp expiryTrackerApp = new ExpiryTrackerApp();
+            ExpiryTrackerApp expiryTrackerApp = new ExpiryTrackerApp(foodItems);
             expiryTrackerApp.setVisible(true);
         });
 
