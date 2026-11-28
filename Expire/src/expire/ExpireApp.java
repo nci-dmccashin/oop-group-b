@@ -2,21 +2,21 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
  */
-package MainApp1;
+package expire;
 import expirytrack.wasteGUImenu;
 
 /**
  *
  * @author mtrsi
  */
-public class mainApp extends javax.swing.JFrame {
+public class ExpireApp extends javax.swing.JFrame {
     
-    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(mainApp.class.getName());
+    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(ExpireApp.class.getName());
 
     /**
      * Creates new form mainApp
      */
-    public mainApp() {
+    public ExpireApp() {
         initComponents();
     }
 
@@ -154,7 +154,7 @@ public class mainApp extends javax.swing.JFrame {
         //</editor-fold>
 
         /* Create and display the form */
-        java.awt.EventQueue.invokeLater(() -> new mainApp().setVisible(true));
+        java.awt.EventQueue.invokeLater(() -> new ExpireApp().setVisible(true));
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
