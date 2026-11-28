@@ -34,6 +34,18 @@ public class FoodProduct {
         this.expiryDate = expiryDate;
     }
 
+    public String getExpiryDate() {
+        return expiryDate;
+    }
+
+    public String getCategory() {
+        return category;
+    }
+
+    public int getQuantity() {
+        return quantity;
+    }
+
     public void setQuantity(int quantity) {
         this.quantity = quantity;
     }
