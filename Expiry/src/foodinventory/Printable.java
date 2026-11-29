@@ -10,4 +10,9 @@ package foodinventory;
  */
 public interface Printable {
     
+    public String printDetails(); //print product details 
+    
+    
+    
+    
 }
