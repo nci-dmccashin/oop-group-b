@@ -9,7 +9,7 @@ package foodinventory;
  * @author kri
  */
 public class InventoryGUI extends javax.swing.JFrame {
-    
+    private InventoryManager inventory;
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(InventoryGUI.class.getName());
 
     /**
@@ -17,6 +17,7 @@ public class InventoryGUI extends javax.swing.JFrame {
      */
     public InventoryGUI() {
         initComponents();
+        this.inventory = inventory;
     }
 
     /**
@@ -87,7 +88,7 @@ public class InventoryGUI extends javax.swing.JFrame {
 
     private void addBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_addBtnActionPerformed
         // TODO add your handling code here:
-         AddProductGUI myGUI = new AddProductGUI(); //go to add product JFrame
+        AddProductGUI myGUI = new AddProductGUI(); //go to add product JFrame
         myGUI.setVisible(true);
         this.dispose();
     }//GEN-LAST:event_addBtnActionPerformed

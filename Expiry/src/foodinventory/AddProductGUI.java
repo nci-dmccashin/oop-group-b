@@ -9,6 +9,7 @@ package foodinventory;
  * @author kri
  */
 public class AddProductGUI extends javax.swing.JFrame {
+    private InventoryManager inventory; //inventory manager
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(AddProductGUI.class.getName());
 
@@ -17,6 +18,7 @@ public class AddProductGUI extends javax.swing.JFrame {
      */
     public AddProductGUI() {
         initComponents();
+        this.inventory = inventory;
     }
 
     /**
