@@ -44,6 +44,7 @@ public class InventoryGUI extends javax.swing.JFrame {
         addBtn = new javax.swing.JButton();
         backBtn = new javax.swing.JButton();
         searchBtn = new javax.swing.JButton();
+        displayBtn = new javax.swing.JButton();
 
         jLabel1.setText("jLabel1");
 
@@ -64,6 +65,10 @@ public class InventoryGUI extends javax.swing.JFrame {
         searchBtn.setText("Search");
         searchBtn.addActionListener(this::searchBtnActionPerformed);
 
+        displayBtn.setBackground(new java.awt.Color(255, 153, 51));
+        displayBtn.setText("Display Products");
+        displayBtn.addActionListener(this::displayBtnActionPerformed);
+
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
@@ -73,16 +78,20 @@ public class InventoryGUI extends javax.swing.JFrame {
                 .addComponent(addBtn)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                 .addComponent(searchBtn)
-                .addGap(36, 36, 36))
+                .addGap(35, 35, 35))
             .addGroup(layout.createSequentialGroup()
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(layout.createSequentialGroup()
                         .addGap(154, 154, 154)
                         .addComponent(inventoryLBL))
                     .addGroup(layout.createSequentialGroup()
-                        .addGap(124, 124, 124)
-                        .addComponent(backBtn)))
-                .addContainerGap(133, Short.MAX_VALUE))
+                        .addGap(110, 110, 110)
+                        .addComponent(backBtn, javax.swing.GroupLayout.PREFERRED_SIZE, 188, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addContainerGap(102, Short.MAX_VALUE))
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addComponent(displayBtn)
+                .addGap(133, 133, 133))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -93,9 +102,11 @@ public class InventoryGUI extends javax.swing.JFrame {
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(addBtn)
                     .addComponent(searchBtn))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 67, Short.MAX_VALUE)
-                .addComponent(backBtn)
-                .addGap(66, 66, 66))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 31, Short.MAX_VALUE)
+                .addComponent(displayBtn)
+                .addGap(32, 32, 32)
+                .addComponent(backBtn, javax.swing.GroupLayout.PREFERRED_SIZE, 41, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(29, 29, 29))
         );
 
         pack();
@@ -125,13 +136,22 @@ public class InventoryGUI extends javax.swing.JFrame {
 
     private void backBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_backBtnActionPerformed
         // TODO add your handling code here:
+        //JOptionPane.showMessageDialog(null, "Back button clicked"); // test button
         //back to main menu 
-        ExpireApp myGUI= new ExpireApp();
+        ExpireApp myGUI= new ExpireApp(); 
         myGUI.setVisible(true);
         this.dispose(); //close current JFrame 
                 
         
     }//GEN-LAST:event_backBtnActionPerformed
+
+    private void displayBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_displayBtnActionPerformed
+        // TODO add your handling code here:
+        //display products
+        String details = inventory.displayProducts(); //collect list of products and put it in obj
+        JOptionPane.showMessageDialog(null, details); //show created obj
+              
+    }//GEN-LAST:event_displayBtnActionPerformed
 
     /**
      * @param args the command line arguments
@@ -161,6 +181,7 @@ public class InventoryGUI extends javax.swing.JFrame {
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton addBtn;
     private javax.swing.JButton backBtn;
+    private javax.swing.JButton displayBtn;
     private javax.swing.JLabel inventoryLBL;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JButton searchBtn;
