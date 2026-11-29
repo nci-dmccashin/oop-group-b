@@ -26,13 +26,14 @@ public class ExpiryDateTrackerCalculator {
     // ArrayList is instatiated as it is created in this class
     protected ArrayList<FoodProduct> expiringSoonFoodItems = new ArrayList();
     protected ArrayList<FoodProduct> expiringLongFoodItems = new ArrayList();
+    
+    // Create DateTimeFormatter to format expiryDate as dd-mm-YYYY
+    protected static DateTimeFormatter expiryDateFormatter = DateTimeFormatter.ofPattern("dd MM yyyy");
 
     // Create common expiryDateFormatter
     public DateTimeFormatter getExpiryDateFormatter() {
         return expiryDateFormatter;
     }
-    // Create DateTimeFormatter to format expiryDate as dd-mm-YYYY
-    protected DateTimeFormatter expiryDateFormatter = DateTimeFormatter.ofPattern("dd MM yyyy");
     
     // HashMap of food items in days remaining (days remaining, FoodProduct)
     protected ArrayList<FoodProductRemainingDays> foodItemsDaysRemaining = new ArrayList();
