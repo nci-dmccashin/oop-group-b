@@ -26,6 +26,13 @@ public class ExpiryDateTrackerCalculator {
     // ArrayList is instatiated as it is created in this class
     protected ArrayList<FoodProduct> expiringSoonFoodItems = new ArrayList();
     protected ArrayList<FoodProduct> expiringLongFoodItems = new ArrayList();
+
+    // Create common expiryDateFormatter
+    public DateTimeFormatter getExpiryDateFormatter() {
+        return expiryDateFormatter;
+    }
+    // Create DateTimeFormatter to format expiryDate as dd-mm-YYYY
+    protected DateTimeFormatter expiryDateFormatter = DateTimeFormatter.ofPattern("dd MM yyyy");
     
     // HashMap of food items in days remaining (days remaining, FoodProduct)
     protected ArrayList<FoodProductRemainingDays> foodItemsDaysRemaining = new ArrayList();
@@ -60,8 +67,6 @@ public class ExpiryDateTrackerCalculator {
         while (foodItemsIt.hasNext()) {
             FoodProduct foodItem = foodItemsIt.next();
             
-            // Create DateTimeFormatter to format expiryDate as dd-mm-YYYY so it can be subtracted from today's date
-            DateTimeFormatter expiryDateFormatter = DateTimeFormatter.ofPattern("dd MM yyyy");
             // Get formatted time with seconds assuming time is midnight
             LocalDateTime expiryDateFormatted = LocalDate.parse(foodItem.getExpiryDate(), expiryDateFormatter).atStartOfDay();
             
