@@ -20,11 +20,13 @@ public class AddProductGUI extends javax.swing.JFrame {
      */
     public AddProductGUI() { //default constructor
         initComponents();
+        getContentPane().setBackground(new java.awt.Color(255, 235, 204)); //background color
         inventory = new InventoryManager();
     }
 
     public AddProductGUI(InventoryManager inventory) { // constructor with inventory
-        initComponents();
+        initComponents(); 
+        getContentPane().setBackground(new java.awt.Color(255, 235, 204));//background color
         this.inventory = inventory;
     }
     

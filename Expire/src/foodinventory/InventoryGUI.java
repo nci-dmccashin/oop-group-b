@@ -21,12 +21,14 @@ public class InventoryGUI extends javax.swing.JFrame {
      */
     public InventoryGUI() {
         initComponents();
+        getContentPane().setBackground(new java.awt.Color(255, 235, 204));//add background color
         inventory = new InventoryManager();
               
     }
 
     public InventoryGUI(InventoryManager inventory) {
         initComponents();
+        getContentPane().setBackground(new java.awt.Color(255, 235, 204)); //background color
         this.inventory = inventory;
     }
 
