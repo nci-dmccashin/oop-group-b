@@ -20,13 +20,13 @@ public class AddProductGUI extends javax.swing.JFrame {
      */
     public AddProductGUI() { //default constructor
         initComponents();
-        getContentPane().setBackground(new java.awt.Color(255, 235, 204)); //background color
+        getContentPane().setBackground(new java.awt.Color(255,204,153)); //background color
         inventory = new InventoryManager();
     }
 
     public AddProductGUI(InventoryManager inventory) { // constructor with inventory
         initComponents(); 
-        getContentPane().setBackground(new java.awt.Color(255, 235, 204));//background color
+        getContentPane().setBackground(new java.awt.Color(255,204,153));//background color
         this.inventory = inventory;
     }
     
@@ -53,6 +53,7 @@ public class AddProductGUI extends javax.swing.JFrame {
         addLBL = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        setBackground(new java.awt.Color(255, 204, 153));
 
         nameLBL.setText("Product Name");
 
