@@ -5,6 +5,7 @@
 package foodinventory;
 
 import javax.swing.JOptionPane;
+import expire.ExpireApp;
 
 /**
  *
@@ -47,15 +48,19 @@ public class InventoryGUI extends javax.swing.JFrame {
         jLabel1.setText("jLabel1");
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        setBackground(new java.awt.Color(255, 153, 0));
 
         inventoryLBL.setText("Food Inventory");
 
+        addBtn.setBackground(new java.awt.Color(255, 153, 0));
         addBtn.setText("Add");
         addBtn.addActionListener(this::addBtnActionPerformed);
 
+        backBtn.setBackground(new java.awt.Color(255, 153, 0));
         backBtn.setText("Back to Main Menu");
         backBtn.addActionListener(this::backBtnActionPerformed);
 
+        searchBtn.setBackground(new java.awt.Color(255, 153, 0));
         searchBtn.setText("Search");
         searchBtn.addActionListener(this::searchBtnActionPerformed);
 
@@ -120,6 +125,12 @@ public class InventoryGUI extends javax.swing.JFrame {
 
     private void backBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_backBtnActionPerformed
         // TODO add your handling code here:
+        //back to main menu 
+        ExpireApp myGUI= new ExpireApp();
+        myGUI.setVisible(true);
+        this.dispose(); //close current JFrame 
+                
+        
     }//GEN-LAST:event_backBtnActionPerformed
 
     /**
