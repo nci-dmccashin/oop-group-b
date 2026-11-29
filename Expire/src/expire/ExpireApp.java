@@ -7,6 +7,7 @@ import ExpiryTracker.ExpiryTrackerApp;
 import expirytrack.wasteGUImenu;
 
 import foodinventory.FoodProduct;
+import foodinventory.InventoryGUI;
 import java.util.ArrayList;
 
 /**
@@ -128,6 +129,8 @@ public class ExpireApp extends javax.swing.JFrame {
 
     private void intentoryBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_intentoryBtnActionPerformed
         // TODO add your handling code here:
+        InventoryGUI inventory = new InventoryGUI();
+        inventory.setVisible(true);
     }//GEN-LAST:event_intentoryBtnActionPerformed
 
     private void wasteBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_wasteBtnActionPerformed
