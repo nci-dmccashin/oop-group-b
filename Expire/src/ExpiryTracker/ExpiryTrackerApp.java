@@ -26,8 +26,8 @@ public class ExpiryTrackerApp {
         // TODO code application logic here
         // Temporary: Create 6 food items
         for (int i = 0; i <= 3; i++) {
-           foodProducts.add(new FoodProduct("Apple", "fruit", "02 12 2026", 2));
-           foodProducts.add(new FoodProduct("Bread", "baked", "13 03 2026", 3));
+           foodProducts.add(new FoodProduct("Apple", "fruit", "23 12 2026", 2));
+           foodProducts.add(new FoodProduct("Bread", "baked", "03 12 2026", 3));
         }
         
         this.edtm = new ExpiryDateTrackerManager(foodProducts);
