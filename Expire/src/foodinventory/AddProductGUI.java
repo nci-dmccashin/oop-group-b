@@ -158,7 +158,7 @@ public class AddProductGUI extends javax.swing.JFrame {
 
     private void backBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_backBtnActionPerformed
         // TODO add your handling code here:
-        InventoryGUI myGUI = new InventoryGUI(); //back to Inventory
+        InventoryGUI myGUI = new InventoryGUI(inventory); //back to Inventory
         myGUI.setVisible(true);
         this.dispose(); //close current JFrame
     }//GEN-LAST:event_backBtnActionPerformed

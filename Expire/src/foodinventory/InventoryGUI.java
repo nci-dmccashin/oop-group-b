@@ -114,27 +114,25 @@ public class InventoryGUI extends javax.swing.JFrame {
 
     private void addBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_addBtnActionPerformed
         // TODO add your handling code here:
-        AddProductGUI myGUI = new AddProductGUI(); //go to add product JFrame
-        myGUI.setVisible(true);
-        this.dispose();
+       AddProductGUI myGUI = new AddProductGUI(inventory);
+       myGUI.setVisible(true);
+       this.dispose();
     }//GEN-LAST:event_addBtnActionPerformed
 
     private void searchBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_searchBtnActionPerformed
         // TODO add your handling code here:
-        AddProductGUI myGUI = new AddProductGUI(inventory);// open addproductGUI
-        myGUI.setVisible(true);
-        this.dispose();
-        //search product 
-        String name = JOptionPane.showInputDialog(null, "Enter product name");
-        if(name!=null){
-            FoodProduct product =inventory.searchProduct(name); //serch product in list
-            if(product!=null){
-                JOptionPane.showMessageDialog(null,product.printDetails());
-                
-            }else{
-                JOptionPane.showMessageDialog(null, "Product not found");
-            }
+         String name = JOptionPane.showInputDialog(null, "Enter product name");
+
+         if (name != null) {
+
+            FoodProduct product = inventory.searchProduct(name);
+
+        if (product != null) {
+            JOptionPane.showMessageDialog(null, product.printDetails());
+        } else {
+            JOptionPane.showMessageDialog(null, "Product not found");
         }
+    }
     }//GEN-LAST:event_searchBtnActionPerformed
 
     private void backBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_backBtnActionPerformed
