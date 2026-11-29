@@ -4,10 +4,13 @@
  */
 package foodinventory;
 
+import javax.swing.JOptionPane;
+
 /**
  *
  * @author kri
  */
+
 public class InventoryGUI extends javax.swing.JFrame {
     private InventoryManager inventory;
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(InventoryGUI.class.getName());
@@ -51,6 +54,7 @@ public class InventoryGUI extends javax.swing.JFrame {
         addBtn.addActionListener(this::addBtnActionPerformed);
 
         backBtn.setText("Back to Main Menu");
+        backBtn.addActionListener(this::backBtnActionPerformed);
 
         searchBtn.setText("Search");
         searchBtn.addActionListener(this::searchBtnActionPerformed);
@@ -101,7 +105,22 @@ public class InventoryGUI extends javax.swing.JFrame {
 
     private void searchBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_searchBtnActionPerformed
         // TODO add your handling code here:
+        //search product 
+        String name = JOptionPane.showInputDialog(null, "Enter product name");
+        if(name!=null){
+            FoodProduct product =inventory.searchProduct(name); //serch product in list
+            if(product!=null){
+                JOptionPane.showMessageDialog(null,product.printDetails());
+                
+            }else{
+                JOptionPane.showMessageDialog(null, "Product not found");
+            }
+        }
     }//GEN-LAST:event_searchBtnActionPerformed
+
+    private void backBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_backBtnActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_backBtnActionPerformed
 
     /**
      * @param args the command line arguments
