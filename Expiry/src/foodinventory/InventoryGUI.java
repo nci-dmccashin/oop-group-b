@@ -17,6 +17,12 @@ public class InventoryGUI extends javax.swing.JFrame {
      */
     public InventoryGUI() {
         initComponents();
+        inventory = new InventoryManager();
+              
+    }
+
+    public InventoryGUI(InventoryManager inventory) {
+        initComponents();
         this.inventory = inventory;
     }
 

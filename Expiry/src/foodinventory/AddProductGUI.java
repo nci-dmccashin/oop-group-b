@@ -4,6 +4,8 @@
  */
 package foodinventory;
 
+import javax.swing.JOptionPane;
+
 /**
  *
  * @author kri
@@ -16,11 +18,17 @@ public class AddProductGUI extends javax.swing.JFrame {
     /**
      * Creates new form AddProductGUI
      */
-    public AddProductGUI() {
+    public AddProductGUI() { //default constructor
         initComponents();
         this.inventory = inventory;
     }
 
+    public AddProductGUI(InventoryManager inventory) { // constructor with inventory
+        initComponents();
+        this.inventory = inventory;
+    }
+    
+    
     /**
      * This method is called from within the constructor to initialize the form.
      * WARNING: Do NOT modify this code. The content of this method is always
@@ -120,6 +128,21 @@ public class AddProductGUI extends javax.swing.JFrame {
 
     private void saveBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_saveBtnActionPerformed
         // TODO add your handling code here:
+        // get product details
+        String name = nameTF.getText();
+        String category = categoryTF.getText();
+        String expiryDate = expiryTF.getText();
+        
+        try{
+            int quantity =Integer.parseInt(quantityTF.getText());
+            //create product 
+            FoodProduct product = new FoodProduct(name, category, expiryDate, quantity);
+            //add product to list
+            inventory.addProduct(product);
+            JOptionPane.showMessageDialog(null,"Produc added");
+        }catch(NumberFormatException e) {
+            JOptionPane.showMessageDialog(null,"Enter valid quantity");
+        }
     }//GEN-LAST:event_saveBtnActionPerformed
 
     private void backBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_backBtnActionPerformed
