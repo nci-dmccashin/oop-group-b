@@ -121,6 +121,9 @@ public class InventoryGUI extends javax.swing.JFrame {
 
     private void searchBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_searchBtnActionPerformed
         // TODO add your handling code here:
+        AddProductGUI myGUI = new AddProductGUI(inventory);// open addproductGUI
+        myGUI.setVisible(true);
+        this.dispose();
         //search product 
         String name = JOptionPane.showInputDialog(null, "Enter product name");
         if(name!=null){

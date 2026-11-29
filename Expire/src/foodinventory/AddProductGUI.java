@@ -20,7 +20,7 @@ public class AddProductGUI extends javax.swing.JFrame {
      */
     public AddProductGUI() { //default constructor
         initComponents();
-        this.inventory = inventory;
+        inventory = new InventoryManager();
     }
 
     public AddProductGUI(InventoryManager inventory) { // constructor with inventory
@@ -138,6 +138,7 @@ public class AddProductGUI extends javax.swing.JFrame {
 
     private void saveBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_saveBtnActionPerformed
         // TODO add your handling code here:
+        //JOptionPane.showMessageDialog(null, "Save button clicked"); // test for button
         // get product details
         String name = nameTF.getText();
         String category = categoryTF.getText();
@@ -149,7 +150,7 @@ public class AddProductGUI extends javax.swing.JFrame {
             FoodProduct product = new FoodProduct(name, category, expiryDate, quantity);
             //add product to list
             inventory.addProduct(product);
-            JOptionPane.showMessageDialog(null,"Produc added");
+            JOptionPane.showMessageDialog(null,"Product added");
         }catch(NumberFormatException e) {
             JOptionPane.showMessageDialog(null,"Enter valid quantity");
         }
