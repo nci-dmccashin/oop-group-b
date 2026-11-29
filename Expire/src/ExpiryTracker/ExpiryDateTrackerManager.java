@@ -7,6 +7,7 @@ package ExpiryTracker;
 import java.util.ArrayList;
 
 import foodinventory.FoodProduct;
+import static javax.swing.WindowConstants.HIDE_ON_CLOSE;
 
 /**
  *
@@ -23,6 +24,7 @@ public class ExpiryDateTrackerManager {
         expiryDateTrackerCalculator.calculateFoodExpiration();
         this.expiryGUI = new ExpiryDateTrackerGUI(foodItems);
         expiryGUI.setVisible(true);
+        expiryGUI.setDefaultCloseOperation(HIDE_ON_CLOSE);
     }
     
 }
