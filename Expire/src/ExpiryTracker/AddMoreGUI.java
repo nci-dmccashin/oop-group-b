@@ -145,7 +145,13 @@ public class AddMoreGUI extends ExpiryTrackerCommonGUI {
         
         // Display preview
         previewTA.setVisible(true);
-        previewTA.setText(newProduct.printDetails());
+        // Create output string
+        StringBuffer outputText = new StringBuffer();
+        outputText.append(String.format("Name: %s\n", newProduct.getName()));
+        outputText.append(String.format("Category: %s\n", newProduct.getCategory()));
+        outputText.append(String.format("Expiry Date: %s\n", newProduct.getExpiryDate()));
+        outputText.append(String.format("Quantity: %d", newProduct.getQuantity()));
+        previewTA.setText(outputText.toString());
     }//GEN-LAST:event_createBtnActionPerformed
 
 //    /**
