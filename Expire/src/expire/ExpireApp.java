@@ -3,7 +3,11 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
  */
 package expire;
+import ExpiryTracker.ExpiryTrackerApp;
 import expirytrack.wasteGUImenu;
+
+import foodinventory.FoodProduct;
+import java.util.ArrayList;
 
 /**
  *
@@ -12,7 +16,7 @@ import expirytrack.wasteGUImenu;
 public class ExpireApp extends javax.swing.JFrame {
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(ExpireApp.class.getName());
-
+    private ArrayList<FoodProduct> foodProducts = new ArrayList();
     /**
      * Creates new form mainApp
      */
@@ -66,6 +70,7 @@ public class ExpireApp extends javax.swing.JFrame {
         expiryBtn.setText("Expiry Date Tracker");
         expiryBtn.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         expiryBtn.setOpaque(true);
+        expiryBtn.addActionListener(this::expiryBtnActionPerformed);
 
         wasteBtn.setBackground(new java.awt.Color(51, 255, 204));
         wasteBtn.setFont(new java.awt.Font("Bodoni MT Condensed", 1, 18)); // NOI18N
@@ -131,6 +136,12 @@ public class ExpireApp extends javax.swing.JFrame {
         menu.setVisible(true);
         this.setVisible(false);
     }//GEN-LAST:event_wasteBtnActionPerformed
+
+    private void expiryBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_expiryBtnActionPerformed
+        // TODO add your handling code here:
+        ExpiryTrackerApp expiryTrackerApp = new ExpiryTrackerApp(foodProducts);
+        expiryTrackerApp.setVisible(true);
+    }//GEN-LAST:event_expiryBtnActionPerformed
 
     /**
      * @param args the command line arguments
